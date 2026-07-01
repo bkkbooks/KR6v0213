@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0213/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 比丘郭曇勝造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0014.xml
+    old_id: I01n0014
+hash: sha256:4a8e82b8d9fc3ef54332d814b1778f88ea073fcd95b68ed04d3e2cc2d309ac17

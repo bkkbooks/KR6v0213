@@ -1,0 +1,85 @@
+canonical_identifier: bkk:krp/KR6v0213/v1
+canonical_location: https://kanripo.org/bkk/KR6v0213/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 比丘郭曇勝造像記
+  identifiers:
+    alt_id:
+    - I01n0014
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0014.xml
+    old_id: I01n0014
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: 史
+  label: 史
+  source_xml_id: wit1
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0213_000.yaml, hash: 'sha256:4a8e82b8d9fc3ef54332d814b1778f88ea073fcd95b68ed04d3e2cc2d309ac17'}
+  - {seq: 1, filename: KR6v0213_001.yaml, hash: 'sha256:40856187a1237222b23ee6cda214c5eda7b08901f4af21bc0381e30642a46ad1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0213_001.markers.yaml, hash: 'sha256:b6df70b8450074b6b39bacc31a544a5bd034d604cb60707f867c2c4a90f3a476'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0213_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 459
+  label: 比丘郭曇勝造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0213_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0213_I_001-mulu-2
+    span:
+    - body
+    - 170
+    - 170
+  label: 之二　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0213_I_001-mulu-3
+    span:
+    - body
+    - 243
+    - 243
+  label: 之三　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0213_I_001-mulu-4
+    span:
+    - body
+    - 343
+    - 343
+  label: 之四　碑側
+  type: mulu
+  level: 1
+hash: sha256:eefae99bbd246ec0441a577d040c2f9e444b6748ebaf9ceafe86c617bfb6f725
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
