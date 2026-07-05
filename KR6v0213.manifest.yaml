@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0213_000.yaml, hash: 'sha256:4a8e82b8d9fc3ef54332d814b1778f88ea073fcd95b68ed04d3e2cc2d309ac17'}
-  - {seq: 1, filename: KR6v0213_001.yaml, hash: 'sha256:40856187a1237222b23ee6cda214c5eda7b08901f4af21bc0381e30642a46ad1'}
+  - {seq: 1, filename: KR6v0213_001.yaml, hash: 'sha256:8f79a43a96dbab6c9646390d3a9b1018ebe4885f6e61388b7305e4dde3839b94'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0213_001.markers.yaml, hash: 'sha256:b6df70b8450074b6b39bacc31a544a5bd034d604cb60707f867c2c4a90f3a476'}
+  - {seq: 0, role: markers, filename: assets/KR6v0213_000.markers.yaml, hash: 'sha256:64a344e0f7e061ce7466336961ff2751e5c6617f8c64e66ca7d542a5e631c326'}
+  - {seq: 1, role: markers, filename: assets/KR6v0213_001.markers.yaml, hash: 'sha256:78632c8dfe1f200c93131c257c46057755762cbc2fc5011f1d931e71e81429cd'}
 table_of_contents:
 - ref:
     seq: 1
@@ -79,7 +80,4 @@ table_of_contents:
   label: 之四　碑側
   type: mulu
   level: 1
-hash: sha256:eefae99bbd246ec0441a577d040c2f9e444b6748ebaf9ceafe86c617bfb6f725
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:28e194577e5a6399142b6ef6fe1a13afc21f6a0f9fd2d0dc2698d455d6b4c589
